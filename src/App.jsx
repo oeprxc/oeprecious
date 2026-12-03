@@ -36,8 +36,8 @@ const App = () => {
                 PreciousEmmanuelO@outlook.com
               </a>
               <br />
-              {/* Portfolio:{" "} */}
-              <a href="https://oeprxc.github.io" target="_blank" rel="noopener noreferrer">
+              {/* Portfolio:{" "} */}              
+              <a href="https://oeprxc.github.io/oeprecious/" target="_blank" rel="noopener noreferrer">
                 Portfolio
               </a>{" "}
               • {" "}
