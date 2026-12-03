@@ -37,11 +37,11 @@ const App = () => {
               </a>
               <br />
               {/* Portfolio:{" "} */}
-              <a href="https://oeprecious.github.io" target="_blank" rel="noopener noreferrer">
+              <a href="https://oeprxc.github.io" target="_blank" rel="noopener noreferrer">
                 Portfolio
               </a>{" "}
               • {" "}
-              <a href="https://github.com/oeprecious" target="_blank" rel="noopener noreferrer">
+              <a href="https://github.com/oeprxc" target="_blank" rel="noopener noreferrer">
                 GitHub
               </a>{" "}
               • {" "}
@@ -104,7 +104,7 @@ const App = () => {
               <p>React.js, JavaScript, LocalStorage</p>
               <p>
                 Live Demo: {""}
-                <a href="https://oeprecious.github.io/my-notes-app/" target="_blank" rel="noopener noreferrer"> oeprecious.github.io/my-notes-app/</a>
+                <a href="https://oeprxc.github.io/my-notes-app/" target="_blank" rel="noopener noreferrer"> oeprxc.github.io/my-notes-app/</a>
               </p>
               <ul>
 
@@ -122,7 +122,7 @@ const App = () => {
               <p>React.js, CSS3, LocalStorage</p>
               <p>
                 Live Demo: {""}
-                <a href="https://oeprecious.github.io/blog/" target="_blank" rel="noopener noreferrer"> oeprecious.github.io/blog/</a>
+                <a href="https://oeprxc.github.io/blog/" target="_blank" rel="noopener noreferrer"> oeprxc.github.io/blog/</a>
               </p>
               <ul>
 
@@ -143,7 +143,7 @@ const App = () => {
               <p>React.js, Figma, CSS3</p>
               <p>
                 Live Demo: {""}
-                <a href="https://oeprecious.github.io/lume-jewels/" target="_blank" rel="noopener noreferrer"> oeprecious.github.io/lume-jewels/</a>
+                <a href="https://oeprxc.github.io/lume-jewels/" target="_blank" rel="noopener noreferrer"> oeprxc.github.io/lume-jewels/</a>
               </p>
               <ul>
 
