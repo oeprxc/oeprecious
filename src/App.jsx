@@ -37,7 +37,7 @@ const App = () => {
               </a>
               <br />
               {/* Portfolio:{" "} */}
-              <a href="https://oeprxc.github.io" target="_blank" rel="noopener noreferrer">
+              <a href="https://oeprecious.github.io" target="_blank" rel="noopener noreferrer">
                 Portfolio
               </a>{" "}
               • {" "}
