@@ -36,10 +36,8 @@ const App = () => {
                 PreciousEmmanuelO@outlook.com
               </a>
               <br />
-              {/* Portfolio:{" "} */}              
-              <a href="https://oeprxc.github.io/oeprecious/" target="_blank" rel="noopener noreferrer">
-                Portfolio
-              </a>{" "}
+              {/* Download CV:{" "} */}
+              <a href=" https://docs.google.com/document/d/1WL2lvGM7kmafsN558krOyflMEKF6W2km3xTnCc84DoE/export?format=pdf">Download CV</a>{" "}
               • {" "}
               <a href="https://github.com/oeprxc" target="_blank" rel="noopener noreferrer">
                 GitHub
