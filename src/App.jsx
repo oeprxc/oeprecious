@@ -69,8 +69,18 @@ const App = () => {
 
           </section>
 
+            {/* Education */}
+          <section className="education">
 
-          {/* About section */}
+            <div className="education">
+              <h3>EDUCATION</h3>
+              Bachelor of Science in Education (B.Sc.Ed.)
+              Ignatius Ajuru University of Education, Port Harcourt, Nigeria | 2021 – 2025
+            </div>
+          </section>
+
+
+          {/* Skills section */}
 
           <section className="skills">
             <h3>TECHNICAL SKILLS</h3>
@@ -172,16 +182,6 @@ const App = () => {
                 </li>
 
               </ul>
-            </div>
-          </section>
-
-          {/* Education */}
-          <section className="education">
-
-            <div className="education">
-              <h3>EDUCATION</h3>
-              Bachelor of Science in Education (B.Sc.Ed.)
-              Ignatius Ajuru University of Education, Port Harcourt, Nigeria | 2021 – 2025
             </div>
           </section>
 
