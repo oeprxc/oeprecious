@@ -69,7 +69,7 @@ const App = () => {
 
           </section>
 
-            {/* Education */}
+          {/* Education */}
           <section className="education">
 
             <div className="education">
@@ -112,7 +112,12 @@ const App = () => {
               <p>React.js, JavaScript, LocalStorage</p>
               <p>
                 Live Demo: {""}
-                <a href="https://oeprxc.github.io/my-notes-app/" target="_blank" rel="noopener noreferrer"> oeprxc.github.io/my-notes-app/</a>
+                <a href="https://oeprxc.github.io/my-notes-app/" target="_blank" rel="noopener noreferrer">oeprxc.github.io/my-notes-app/</a>
+              </p>
+
+              <p>
+                View Repo: {""}
+                <a href="https://github.com/oeprxc/my-notes-app" target="_blank" rel="noopener noreferrer">github.com/oeprxc/my-notes-app</a>
               </p>
               <ul>
 
@@ -131,6 +136,11 @@ const App = () => {
               <p>
                 Live Demo: {""}
                 <a href="https://oeprxc.github.io/blog/" target="_blank" rel="noopener noreferrer"> oeprxc.github.io/blog/</a>
+              </p>
+
+              <p>
+                View Repo: {""}
+                <a href="https://github.com/oeprxc/blog" target="_blank" rel="noopener noreferrer">github.com/oeprxc/blog</a>
               </p>
               <ul>
 
@@ -153,6 +163,11 @@ const App = () => {
                 Live Demo: {""}
                 <a href="https://oeprxc.github.io/lume-jewels/" target="_blank" rel="noopener noreferrer"> oeprxc.github.io/lume-jewels/</a>
               </p>
+
+              <p>
+                View Repo: {""}
+                <a href="https://github.com/oeprxc/lume-jewels" target="_blank" rel="noopener noreferrer">github.com/oeprxc/lume-jewels</a>
+              </p>
               <ul>
 
                 <li>Designed an end-to-end minimal luxury jewelry e-commerce concept in Figma, progressing from moodboards and wireframes to high-fidelity desktop, tablet, and mobile prototypes.
@@ -169,6 +184,11 @@ const App = () => {
               <p>
                 Live Demo: {""}
                 <a href="https://tradingplandashboard.netlify.app/" target="_blank" rel="noopener noreferrer">https://tradingplandashboard.netlify.app/</a>
+              </p>
+
+              <p>
+                View Repo: {""}
+                <a href="https://github.com/oeprxc/trading-dashboard" target="_blank" rel="noopener noreferrer">github.com/oeprxc/trading-dashboard</a>
               </p>
               <ul>
 
