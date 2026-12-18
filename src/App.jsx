@@ -87,7 +87,7 @@ const App = () => {
 
             <ul className="skillLists">
 
-              <li> Frontend Technologies: HTML5, CSS3, JavaScript (ES6+), React.js, TypeScript
+              <li> Frontend Technologies: HTML5, CSS3, JavaScript (ES6+), React.js TypeScript
               </li>
 
               <li>
@@ -179,26 +179,26 @@ const App = () => {
             </div>
 
             <div className="project4">
-              <h4>Interactive Trading Plan & Dashboard</h4>
-              <p>HTML5, CSS3, Vanilla JavaScript</p>
+              <h4>Course Goals Tracker</h4>
+              <p>React, TypeScript, Vite, CSS3</p>
               <p>
                 Live Demo: {""}
-                <a href="https://tradingplandashboard.netlify.app/" target="_blank" rel="noopener noreferrer">https://tradingplandashboard.netlify.app/</a>
+                <a href="https://oeprxc.github.io/course-goals/" target="_blank" rel="noopener noreferrer">oeprxc.github.io/course-goals/</a>
               </p>
 
               <p>
                 View Repo: {""}
-                <a href="https://github.com/oeprxc/trading-dashboard" target="_blank" rel="noopener noreferrer">github.com/oeprxc/trading-dashboard</a>
+                <a href="https://github.com/oeprxc/course-goals" target="_blank" rel="noopener noreferrer">github.com/oeprxc/course-goals</a>
               </p>
               <ul>
 
-                <li>Built a responsive frontend trading journal and analytics dashboard with dynamic trade logging (Pair, Entry Price, Stop Loss, Take Profit, Result, and PnL).
+                <li>Built a responsive course goal management application with React and TypeScript to create, organize, and track learning objectives with titles and summaries.
                 </li>
 
-                <li>Engineered automated Profit & Loss (P&L) calculations, risk-to-reward metrics, and a real-time tradingview widget.
+                <li>Engineered form validation with field-level error feedback, input trimming, and confirmation-guarded deletion for safe state management.
                 </li>
 
-                <li> Implemented browser localStorage persistence and mobile-first responsive layouts for seamless cross-device tracking.
+                <li> Implemented an adaptive grid layout (two columns on desktop, single column on mobile) with clean empty-state handling and text-overflowing wrapping.
                 </li>
 
               </ul>
@@ -225,7 +225,7 @@ const App = () => {
               </li>
 
               <li>
-                React & TypeScript The Practical Guide – Udemy (<span className="italic">Instructor: Maximilian Schwarzmuller</span>) | Decembeer 2026
+                React & TypeScript The Practical Guide – Udemy (<span className="italic">Instructor: Maximilian Schwarzmuller</span>) | December 2026
               </li>
             </ul>
           </section>
