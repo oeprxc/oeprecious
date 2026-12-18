@@ -62,7 +62,7 @@ const App = () => {
               <h3>PROFESSIONAL SUMMARY</h3>
 
               <div className="aboutPara">
-                Detail-oriented Junior Frontend Developer with a strong foundation in HTML5, CSS3, JavaScript (ES6+) and React.js. Skilled at turning Figma designs into responsive, interactive web applications with dynamic state management and local storage persistence. Proven ability to build clean, user-friendly products and take them from concept to deployment.
+                Detail-oriented Junior Frontend Developer with a strong foundation in HTML5, CSS3, JavaScript (ES6+) React.js, and TypeScript. Skilled at turning Figma designs into responsive, interactive web applications with dynamic state management and local storage persistence. Proven ability to build clean, user-friendly products and take them from concept to deployment.
               </div>
 
             </div>
@@ -87,7 +87,7 @@ const App = () => {
 
             <ul className="skillLists">
 
-              <li> Frontend Technologies: HTML5, CSS3, JavaScript (ES6+), React.js
+              <li> Frontend Technologies: HTML5, CSS3, JavaScript (ES6+), React.js, TypeScript
               </li>
 
               <li>
@@ -222,6 +222,10 @@ const App = () => {
 
               <li>
                 Figma UI UX Design Essentials – Udemy (<span className="italic">Instructor: Daniel Walter Scott</span>) | October 2026
+              </li>
+
+              <li>
+                React & TypeScript The Practical Guide – Udemy (<span className="italic">Instructor: Maximilian Schwarzmuller</span>) | Decembeer 2026
               </li>
             </ul>
           </section>
