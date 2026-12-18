@@ -44,7 +44,7 @@ const App = () => {
               </a>{" "}
               • {" "}
               <a
-                href="https://www.linkedin.com/in/precious-o-emmanuel-92671142a"
+                href="https://www.linkedin.com/in/oeprxc"
                 target="_blank"
                 rel="noopener noreferrer"
               >
